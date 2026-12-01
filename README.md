@@ -56,6 +56,8 @@ EcuapassBot se licencia por país y empresa. Cada licencia incluye instalación 
 ---
 
 ## LOG
+2026/Dic/01 v8.3.14: Fixed for SLGSTCA
+
 2026/Nov/30 v8.3.13: Improved TSP MCI emblj+mrca
 
 Nov/26/2026 v8.3.12: Added AGCMX+TST support + rwrt sttngs
