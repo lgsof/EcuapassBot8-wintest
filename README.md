@@ -56,7 +56,13 @@ EcuapassBot se licencia por país y empresa. Cada licencia incluye instalación 
 ---
 
 ## LOG
-2026/Dic/01 v8.3.14: Fixed for SLGSTCA
+2026/Dic/02 v8.3.17: Added SLGISTCA-PRVSCNO check and message.
+
+2026/Dic/02 v8.3.16: Marcas+Embalaje for CPI (same as MCI).
+
+2026/Dic/02 v8.3.15: Second SLGSTCA update: larger PDF header. Convert values button (java).
+
+2026/Dic/01 v8.3.14: First update for SLGSTCA (Info clases)
 
 2026/Nov/30 v8.3.13: Improved TSP MCI emblj+mrca
 
