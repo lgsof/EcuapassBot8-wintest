@@ -56,6 +56,10 @@ EcuapassBot se licencia por país y empresa. Cada licencia incluye instalación 
 ---
 
 ## LOG
+2026/Dic/12 v8.3.19: Precintos using copy-paste. Improved geSubjectInfo (nombre with suffixes)
+
+2026/Dic/06 v8.3.18: Checking BSOTO errors: Improves Client Name in CPI (S.A.)
+
 2026/Dic/02 v8.3.17: Added SLGISTCA-PRVSCNO check and message.
 
 2026/Dic/02 v8.3.16: Marcas+Embalaje for CPI (same as MCI).
