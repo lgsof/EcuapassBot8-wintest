@@ -56,6 +56,8 @@ EcuapassBot se licencia por país y empresa. Cada licencia incluye instalación 
 ---
 
 ## LOG
+2026/Dic/12 v8.3.20: Testing update exe in SLGST avirus
+
 2026/Dic/12 v8.3.19: Precintos using copy-paste. Improved geSubjectInfo (nombre with suffixes)
 
 2026/Dic/06 v8.3.18: Checking BSOTO errors: Improves Client Name in CPI (S.A.)
